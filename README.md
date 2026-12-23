@@ -41,7 +41,7 @@ Platform compatibility is subject to testing and dependency requirements.
 
 Clone the repository:
 
-git clone .
+git clone https://github.com/hmtside/GuardWord.git
 
 Enter the project directory:
 
