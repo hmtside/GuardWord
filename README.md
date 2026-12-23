@@ -55,7 +55,7 @@ pip install -r requirements.txt
 
 Run GuardWord:
 
-python main.py
+python GuardWord.py
 
 📱 Supported Environments
 
